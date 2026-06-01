@@ -1,0 +1,23 @@
+[project]
+name = "docker-in-docker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[tool.uv.workspace]
+members = [
+    "session_1",
+    "session_2",
+    "session_3",
+    "session_4",
+    "session_5",
+    "session_5/pytest_session",
+    "session_6",
+    "session_7",
+    "session_8",
+    "session_9",
+    "session_9/session_10",
+    "session_10",
+]

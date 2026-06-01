@@ -1,0 +1,33 @@
+2026-04-24 19:13:03 [UTC] | DEBUG    | myapp:84 | App starting – reading configuration file
+2026-04-24 19:13:03 [UTC] | INFO     | myapp:85 | Server listening on http://0.0.0.0:8080
+2026-04-24 19:13:03 [UTC] | WARNING  | myapp:86 | Config value 'timeout' not set – using default 30 s
+2026-04-24 19:13:03 [UTC] | ERROR    | myapp:87 | Failed to connect to database: connection refused
+2026-04-24 19:13:03 [UTC] | ERROR    | myapp:93 | Unexpected arithmetic error
+Traceback (most recent call last):
+  File "/workspaces/docker-in-docker/session_6/challenge/main.py", line 90, in <module>
+    result = 1 / 0
+             ~~^~~
+ZeroDivisionError: division by zero
+2026-04-24 19:13:03 [UTC] | INFO     | myapp:95 | Graceful shutdown complete
+2026-04-24 19:13:48 [UTC] | DEBUG    | myapp:84 | App starting – reading configuration file
+2026-04-24 19:13:48 [UTC] | INFO     | myapp:85 | Server listening on http://0.0.0.0:8080
+2026-04-24 19:13:48 [UTC] | WARNING  | myapp:86 | Config value 'timeout' not set – using default 30 s
+2026-04-24 19:13:48 [UTC] | ERROR    | myapp:87 | Failed to connect to database: connection refused
+2026-04-24 19:13:48 [UTC] | ERROR    | myapp:93 | Unexpected arithmetic error
+Traceback (most recent call last):
+  File "/workspaces/docker-in-docker/session_6/challenge/main.py", line 90, in <module>
+    result = 1 / 0
+             ~~^~~
+ZeroDivisionError: division by zero
+2026-04-24 19:13:48 [UTC] | INFO     | myapp:95 | Graceful shutdown complete
+2026-04-24 19:13:50 [UTC] | DEBUG    | myapp:84 | App starting – reading configuration file
+2026-04-24 19:13:50 [UTC] | INFO     | myapp:85 | Server listening on http://0.0.0.0:8080
+2026-04-24 19:13:50 [UTC] | WARNING  | myapp:86 | Config value 'timeout' not set – using default 30 s
+2026-04-24 19:13:50 [UTC] | ERROR    | myapp:87 | Failed to connect to database: connection refused
+2026-04-24 19:13:50 [UTC] | ERROR    | myapp:93 | Unexpected arithmetic error
+Traceback (most recent call last):
+  File "/workspaces/docker-in-docker/session_6/challenge/main.py", line 90, in <module>
+    result = 1 / 0
+             ~~^~~
+ZeroDivisionError: division by zero
+2026-04-24 19:13:50 [UTC] | INFO     | myapp:95 | Graceful shutdown complete

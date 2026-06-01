@@ -1,0 +1,9 @@
+[project]
+name = "session-11"
+version = "0.1.0"
+description = "My baller project."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "crewai-tools>=1.14.4",
+]

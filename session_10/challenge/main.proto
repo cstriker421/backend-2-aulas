@@ -1,0 +1,17 @@
+syntax = "proto3";
+package challenge;
+
+// A streaming service: for a given upper bound N, the server streams back
+// each integer from 1 to N together with its cube.
+service CubeStreamService {
+    rpc GetCubeStream (CubeStreamRequest) returns (stream CubeStreamReply) {}
+}
+
+message CubeStreamRequest {
+    int32 upper_bound = 1;  // Stream cubes for 1 .. upper_bound (inclusive)
+}
+
+message CubeStreamReply {
+    int32  number = 1;
+    float  cube   = 2;
+}

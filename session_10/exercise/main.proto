@@ -1,0 +1,15 @@
+syntax = "proto3";
+package exercise;
+
+// A simple service that returns the cube of a given number.
+service CubeService {
+    rpc GetCube (CubeRequest) returns (CubeReply) {}
+}
+
+message CubeRequest {
+    float number = 1;
+}
+
+message CubeReply {
+    float result = 1;
+}
